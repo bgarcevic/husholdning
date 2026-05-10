@@ -6,4 +6,4 @@ Repo for managing a household, including economy, grocery shopping, planning, an
 | Task | Go to | Read | Skills |
 |------|-------|------|--------|
 | Plan work or update repo docs | `./` | `AGENTS.md` | - |
-| Indkøb og madplan | `./Madplan og Indkøb` | `CONTEXT.md` | - |
+| Madplan og Indkøb | `./Madplan og Indkøb` | `CONTEXT.md` | - |
